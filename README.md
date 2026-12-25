@@ -1,5 +1,7 @@
 # VisionInspect · 工业视觉检测
 
+[**下载 Windows x64 版 · v1.0.0**](https://github.com/Rain0915/VisionInspect/releases/download/v1.0.0/VisionInspect-v1.0.0-Windows-x64.zip) · [发布说明](https://github.com/Rain0915/VisionInspect/releases/tag/v1.0.0)
+
 基于 OpenCV 和 Qt 的离线视觉工作台，提供工件尺寸测量、红色孔洞统计和图像预处理。
 
 ![检测工作台](preview.png)
